@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # Install bash, git and cloc
 RUN apk add --no-cache bash git cloc
