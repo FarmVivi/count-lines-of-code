@@ -12,3 +12,9 @@ Dockerfile
 
 # Ignore .idea folder
 .idea
+
+# Repository agent instructions
+.agents
+.claude
+AGENTS.md
+CLAUDE.md
