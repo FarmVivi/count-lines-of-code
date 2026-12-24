@@ -1,9 +1,12 @@
-# Documents
-*.md       text diff=markdown
+# Line endings: LF everywhere, Windows included (the same checkout may be read by Windows, WSL and Linux).
+* text=auto eol=lf
 
-# Scripts
-*.bash     text eol=lf
-*.sh       text eol=lf
+# Windows scripts: cmd.exe expects CRLF.
+*.[cC][mM][dD] text eol=crlf
+*.[bB][aA][tT] text eol=crlf
+
+# Documents
+*.md       diff=markdown
 
 # Exclude files from exporting
 .gitattributes export-ignore
